@@ -1,0 +1,39 @@
+# Wuttup Privacy Policy
+
+Last updated November 9, 2026
+
+## The short version
+
+Wuttup has no accounts, no ads, no analytics and no tracking. The developer runs no servers and never receives your location, photos or anything else about you. What you capture stays on your devices and, if you choose, in your own iCloud.
+
+## Your location
+
+Wuttup uses your location on the device to work out what's in the sky above you. To show local planes, weather, warnings and sky events, it asks the public services listed under Data sources (in the app under Settings > About & Credits) (for example adsb.lol, Open-Meteo, the National Weather Service and the U.S. Naval Observatory) for data near you. Those requests include your approximate or exact coordinates and, like any web request, your IP address. Each service handles them under its own privacy policy. Wuttup reads your location only while it's open; aurora alerts in the background use the last place it saw.
+
+## Camera, microphone and motion
+
+The camera shows the sky and takes the pictures and clips you keep. The microphone is only on while a UFO clip is recording, and only if Record sound with UFO clips is on. Motion and compass readings tell Wuttup where you're pointing. None of this leaves the device unless you save or share it.
+
+## Captures
+
+Each capture keeps its picture or clip with the time, place and direction you were pointing. Captures are stored in the app on your device. If you turn on iCloud Sync, they are also stored in your private iCloud Drive so your other devices can see them. Apple handles that storage; the developer can't see it.
+
+## Shared albums
+
+If you create or join a shared album, the captures you add to it, with their time and place, and your iCloud name are stored in Apple's CloudKit and visible to the people in that album. Only people you invite can see an album. UFO clips go to your UFO Sightings album only while Post UFO clips to a shared album is on in Settings. It starts off for new installs; if you used an earlier test build, it stays as you had it, and you can turn it off there at any time. You can remove captures or leave an album at any time.
+
+## Reports you send
+
+Wuttup can fill in a fireball report for the American Meteor Society or a UFO report for NUFORC. Nothing is sent until you submit it yourself on their website, and what happens next is covered by their policies. The name and email you enter for these reports are kept on your device and in your iCloud key-value storage so you don't have to retype them.
+
+## Reminders and widgets
+
+Reminders are local notifications scheduled on your device. Reminder settings sync through your iCloud key-value storage. Widgets and the Apple Watch app get their data from the phone or from the same public services.
+
+## Children
+
+Wuttup isn't directed at children under 13 and doesn't knowingly collect information from anyone.
+
+## Changes and contact
+
+If this policy changes, the new version will be in the app and at the same web address, with a new date. Questions: dhackel@hackelnet.net.
