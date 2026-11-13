@@ -1,6 +1,6 @@
 # Wuttup support
 
-Questions, bugs or ideas: email [dhackel@hackelnet.net](mailto:dhackel@hackelnet.net). In the TestFlight beta you can also take a screenshot and send it as feedback.
+Questions, bugs or ideas: email [wuttup@hackelnet.net](mailto:wuttup@hackelnet.net). In the TestFlight beta you can also take a screenshot and send it as feedback.
 
 **Wuttup can't find my location.** Turn on Location for Wuttup in Settings > Privacy & Security > Location Services.
 

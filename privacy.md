@@ -1,6 +1,6 @@
 # Wuttup Privacy Policy
 
-Last updated November 9, 2026
+Last updated November 12, 2026
 
 ## The short version
 
@@ -36,4 +36,4 @@ Wuttup isn't directed at children under 13 and doesn't knowingly collect informa
 
 ## Changes and contact
 
-If this policy changes, the new version will be in the app and at the same web address, with a new date. Questions: dhackel@hackelnet.net.
+If this policy changes, the new version will be in the app and at the same web address, with a new date. Questions: wuttup@hackelnet.net.
