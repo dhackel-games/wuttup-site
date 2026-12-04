@@ -4,3 +4,4 @@ Point your iPhone at a light in the sky and tap **Wuttup?** to find out whether 
 
 - [Privacy policy](privacy)
 - [Support](support)
+- [Hackel Rain Gauge privacy policy](raingauge/privacy)
