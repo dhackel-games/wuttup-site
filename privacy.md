@@ -16,7 +16,7 @@ The camera shows the sky and takes the pictures and clips you keep. The micropho
 
 ## Captures
 
-Each capture keeps its picture or clip with the time, place and direction you were pointing. Captures are stored in the app on your device. If you turn on iCloud Sync, they are also stored in your private iCloud Drive so your other devices can see them. Apple handles that storage; the developer can't see it. On Android there is no iCloud Sync; captures stay in the app's storage on your phone and are removed when you uninstall Wuttup. Android's own device backup may include them if you have it turned on.
+Each capture keeps its picture or clip with the time, place and direction you were pointing. Captures are stored in the app on your device. If you turn on iCloud Sync, they are also stored in your private iCloud Drive so your other devices can see them. Apple handles that storage; the developer can't see it. On Android there is no iCloud Sync; captures stay in the app's storage on your phone and are removed when you uninstall Wuttup. Android's Google backup includes your settings, reminders, places and pasted NUFORC reports, but not captures (they're too large); captures move to a new phone only with Android's phone-to-phone transfer. Save keepers to Photos from the capture.
 
 ## Shared albums
 
@@ -24,11 +24,11 @@ If you create or join a shared album, the captures you add to it, with their tim
 
 ## Reports you send
 
-On iPhone and iPad, Wuttup can fill in a fireball report for the American Meteor Society or a UFO report for NUFORC. Nothing is sent until you submit it yourself on their website, and what happens next is covered by their policies. The name and email you enter for these reports are kept on your device and in your iCloud key-value storage so you don't have to retype them.
+Wuttup can fill in a fireball report for the American Meteor Society or a UFO report for NUFORC. Nothing is sent until you submit it yourself on their website, and what happens next is covered by their policies. The name and email you enter for these reports are kept on your device (and on iPhone and iPad, in your iCloud key-value storage) so you don't have to retype them.
 
 ## Reminders and widgets
 
-Reminders are local notifications scheduled on your device. Reminder settings sync through your iCloud key-value storage. On Android, reminders are alarms scheduled on your phone and are restored after it restarts; reminder settings stay on the phone. Widgets, and on iPhone the Apple Watch app, get their data from the phone or from the same public services.
+Reminders are local notifications scheduled on your device. Reminder settings sync through your iCloud key-value storage. On Android, reminders are alarms scheduled on your phone and are restored after it restarts; reminder settings stay on the phone and in your Google backup. Widgets, and on iPhone the Apple Watch app, get their data from the phone or from the same public services.
 
 ## Children
 
