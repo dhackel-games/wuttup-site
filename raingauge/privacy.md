@@ -1,6 +1,6 @@
 # Hackel Rain Gauge Privacy Policy
 
-Last updated December 5, 2026
+Last updated December 24, 2026
 
 ## The short version
 
@@ -8,7 +8,7 @@ Hackel Rain Gauge for iPhone, iPad and Android has no accounts, no ads, no analy
 
 ## Your location and places
 
-If you choose Use my location, the app reads your location on the device to show the forecast and weather map for where you are. On iPhone, places you search for are looked up with Apple Maps. On Android, the search text is sent to the Open-Meteo geocoding service, and the name of your current location comes from Android's geocoder (on most phones, Google's). Your saved places stay on your device. To show forecasts, radar, clouds, warnings and water levels, the app asks public services (for example Open-Meteo, RainViewer, the National Weather Service, NOAA, NASA and the California Data Exchange Center) for data near the place you picked, and map tiles from Esri (map and satellite), RainViewer, NASA and NOAA for the area on screen. Those requests include its coordinates and, like any web request, your IP address. Each service handles them under its own privacy policy.
+If you choose Use my location, the app reads your location on the device to show the forecast and weather map for where you are. On iPhone, places you search for are looked up with Apple Maps. On Android, the search text is sent to the Open-Meteo geocoding service, and the name of your current location comes from Android's geocoder (on most phones, Google's). Your saved places stay on your device. To show forecasts, radar, clouds, warnings and water levels, the app asks public services (for example Open-Meteo, RainViewer, the National Weather Service, NOAA, NASA and the California Data Exchange Center) for data near the place you picked, and map tiles from Esri (map and satellite), OpenFreeMap (coastlines), RainViewer, NASA and NOAA for the area on screen. Those requests include its coordinates and, like any web request, your IP address. Each service handles them under its own privacy policy.
 
 On Android, your saved places and settings may be included in Android's own device backup to your Google account if you have backup turned on.
 
